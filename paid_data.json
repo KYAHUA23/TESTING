@@ -1,0 +1,435 @@
+{
+    "users": {
+        "8773888466": "2026-06-21 07:48:46",
+        "8598277823": "2026-06-16 07:53:27",
+        "8367197211": "2026-06-16 08:38:28",
+        "8134846097": "2026-05-19 09:12:25",
+        "1597241359": "2026-05-18 09:17:49",
+        "-1003585233103": "2026-05-19 09:32:10"
+    },
+    "resellers": {
+        "1597241359": {
+            "credits": 1998
+        },
+        "12345678": {
+            "credits": 50
+        },
+        "8134846097": {
+            "credits": 999
+        },
+        "-1003585233103": {
+            "credits": 1059
+        }
+    },
+    "keys": [
+        {
+            "key": "VIP-X5SW48U8QK",
+            "duration_hours": 720,
+            "status": "used",
+            "created_by": "8723310707",
+            "role": "Admin",
+            "used_by": "8598277823"
+        },
+        {
+            "key": "VIP-JEYBWZHCKU",
+            "duration_hours": 720,
+            "status": "used",
+            "created_by": "8723310707",
+            "role": "Admin",
+            "used_by": "8773888466"
+        },
+        {
+            "key": "VIP-S5Z9UXE216",
+            "duration_hours": 720,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-YSQSOL9ZDF",
+            "duration_hours": 720,
+            "status": "used",
+            "created_by": "8723310707",
+            "role": "Admin",
+            "used_by": "8367197211"
+        },
+        {
+            "key": "VIP-8TPC2KCU1U",
+            "duration_hours": 720,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-BTZ72FG3AD",
+            "duration_hours": 24,
+            "status": "used",
+            "created_by": "8723310707",
+            "role": "Admin",
+            "used_by": "8134846097"
+        },
+        {
+            "key": "VIP-LFEQARUGD7",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-DV774CPEJW",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-0IM2OCKDAR",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-H6RJ3COM0Z",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-IXJQGKTGYD",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-GSKWSXLWO7",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-3SMU7B21EU",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-JWTQWDA83A",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-PZ81FF2XI1",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-Y90IOCC91Z",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-H4G94I828R",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-OUJH4ZB1SB",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-MRY6SMKJ17",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-K423B1MX0F",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-GJSCGUWMTC",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-IKNBNMV75V",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-QMCFTOIAKB",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-1ZK6FEB1JO",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-TQJT50FEFF",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-2FVS9C00MK",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-QC6G6UVXI1",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-TO9POHEH0T",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-WSXBISEOZV",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-M3574N31A8",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-HPIOI4YCQ6",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-L5JBMKV83Y",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-A78H3G62P7",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-ARHXJYMYV8",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-1A3HN4THYI",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-L2DMBYRTM2",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-2LSELXDR3E",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-YMBNHXCHQL",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-0NGC7D8Q47",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-6BVR6TD2FH",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-6B4KZHJAX4",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-IBHRMA6V2L",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-Q05WN2PQE6",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-KM33DW5T27",
+            "duration_hours": 24,
+            "status": "used",
+            "created_by": "8723310707",
+            "role": "Admin",
+            "used_by": "1597241359"
+        },
+        {
+            "key": "VIP-B07AI6N8QQ",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-1E2HM1XX66",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-OPJJ571COU",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-RLK161HF8X",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-1V2NQOZ4ZX",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-BRM5LXANGG",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-4TRZQSEU3C",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-R5EIZ51JCZ",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-EPXBA6UUS3",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-8KO9C5FCTC",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-IVL9MFB0JU",
+            "duration_hours": 24,
+            "status": "unused",
+            "created_by": "8723310707",
+            "role": "Admin"
+        },
+        {
+            "key": "VIP-AP8MP8PIQX",
+            "duration_hours": 24,
+            "status": "used",
+            "created_by": "8723310707",
+            "role": "Admin",
+            "used_by": "-1003585233103"
+        }
+    ],
+    "all_users": [
+        "8723310707",
+        "8773888466",
+        "8598277823",
+        "8367197211",
+        "-1003585233103",
+        "1597241359"
+    ],
+    "groups": {
+        "-1003585233103": "2026-05-18 09:15:36"
+    }
+}
